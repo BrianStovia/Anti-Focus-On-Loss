@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "bg-focus-hook",
+    "bg-focus-helper",
+]
+resolver = "2"
