@@ -2,8 +2,6 @@
 
 A premium, high-performance Windows utility written entirely in **Rust** that prevents single-player games from pausing, muting, or grabbing/snapping the mouse cursor when they lose focus (e.g., when Alt-Tabbing or clicking onto a secondary monitor in multi-monitor setups).
 
-It features a futuristic, dark-themed native GUI built with `egui` and `eframe` that lets you scan and enable background focus with a single click.
-
 ---
 
 ## 🛠 How It Works
